@@ -165,7 +165,7 @@ footer p+p{margin-top:8px;color:var(--gold-light)}
     <path d="M30 96Q50 106 70 96" stroke-width="2"/>
   </symbol></svg>
 <div id="progress" aria-hidden="true"></div>
-<audio id="song" src="./song.mp3" loop preload="auto" playsinline webkit-playsinline></audio>
+<audio id="song" src="./song1.mp3" loop preload="auto" playsinline webkit-playsinline></audio>
 
 <div id="gate" role="button" tabindex="0" aria-label="Open wedding invitation and play song">
   <div class="door l" aria-hidden="true"></div>
@@ -408,7 +408,7 @@ audioToggle.addEventListener("click", () => {
     stopSong(false);
   }
 });
-song.addEventListener("error", () => showToast("Add song.mp3 to repo root for music"));
+song.addEventListener("error", () => showToast("Add song1.mp3 to repo root for music"));
 
 // Stop audio when tab/browser is hidden, backgrounded, or closed
 document.addEventListener("visibilitychange", () => {
